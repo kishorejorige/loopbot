@@ -1,3 +1,8 @@
+import sys
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
 def generate_answer(goal: str) -> str:
     """Generate the first answer."""
     if "welcome" in goal.lower():
